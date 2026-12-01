@@ -1,0 +1,13 @@
+VERSION PARA GITHUB PAGES - PASAPORTE DE VIDEOS
+
+1. Descomprime el ZIP.
+2. Abre index.html para probar la web localmente.
+3. Para publicar en GitHub Pages, sube todos los archivos y las carpetas banderas/ y videos/ a la raiz del repositorio, conservando su estructura.
+4. Reemplaza index.html, styles.css, config.js y script.js y agrega videos.js.
+5. Commit changes. Comprueba Settings > Pages: main y /(root).
+6. Abre el enlace de tu sitio y refresca sin cache si fuera necesario.
+
+Se incluyen los cuatro MP4 originales y 60 banderas locales. Cada recarga reinicia el juego. En la misma pestana, las cuatro banderas anteriores se excluyen cuando sessionStorage esta disponible.
+El desbloqueo es ludico, no un mecanismo de seguridad: los videos son archivos publicos en GitHub Pages.
+
+Version secuencial: escribe el pais de la bandera sin importar mayusculas, minusculas o tildes. Al acertar se intenta reproducir el video con sonido automaticamente. Si el navegador lo impide, usa el control de reproduccion del propio video. Al terminar aparece la siguiente bandera. Los nombres no se muestran en la interfaz.
